@@ -1,0 +1,26 @@
+# 重物与临时（不进仓库）
+
+_研究素材/
+_tmp_crops_612990/
+_归档/
+诗晴/_备份/
+*.zip
+*.7z
+*.rar
+
+# 图片默认不进仓库；参考图例外——GPU 机器做图生视频要用（约 48MB）
+
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+!参考图/**
+
+# 系统文件
+
+Thumbs.db
+desktop.ini
+.DS_Store
+ehthumbs.db
